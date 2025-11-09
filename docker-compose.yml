@@ -1,4 +1,3 @@
-version: "3.7"
 services:
     archiveteam-watchtower:
         container_name: archiveteam-watchtower
